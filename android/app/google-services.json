@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "1090784193703",
+    "project_id": "eventure-8f4d6",
+    "storage_bucket": "eventure-8f4d6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1090784193703:android:5b487807d9b72b47403f82",
+        "android_client_info": {
+          "package_name": "com.sevinc.eventure"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1090784193703-gssqbcm43to7ua19k24bgtbvtoj02itp.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAf4NtHjnNX4ld_nJMVqLpoNrQilorFg_E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1090784193703-gssqbcm43to7ua19k24bgtbvtoj02itp.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
